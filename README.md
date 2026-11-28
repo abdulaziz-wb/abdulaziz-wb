@@ -27,7 +27,7 @@ Open source: [ConstructSys](https://github.com/abdulaziz-wb/ConstructSys) (Djang
 - **Infra:** Docker, Vercel, Railway, Neon, Supabase
 - **Local integrations:** Payme, Click, ATMOS, Eskiz SMS, Telegram login
 
-Languages: Uzbek, Russian, English
+Languages: Uzbek, English
 
 ## Contact
 
