@@ -21,11 +21,11 @@ Open source: [constructuz](https://github.com/ClouDGmUz/constructuz) (Django RES
 
 ## Stack
 
-**Backend:** Python, Django, Django REST Framework, PostgreSQL, JWT/RBAC, pytest
-**Frontend:** TypeScript, React, Next.js, Vite, Tailwind, TanStack
-**Mobile:** Kotlin (Android), Flutter
-**Infra:** Docker, Vercel, Railway, Neon, Supabase
-**Local integrations:** Payme, Click, ATMOS, Eskiz SMS, Telegram login
+- **Backend:** Python, Django, Django REST Framework, PostgreSQL, JWT/RBAC, pytest
+- **Frontend:** TypeScript, React, Next.js, Vite, Tailwind, TanStack
+- **Mobile:** Kotlin (Android), Flutter
+- **Infra:** Docker, Vercel, Railway, Neon, Supabase
+- **Local integrations:** Payme, Click, ATMOS, Eskiz SMS, Telegram login
 
 Languages: Uzbek, Russian, English
 
